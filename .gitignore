@@ -10,6 +10,9 @@ __pycache__/
 # 個人の学習ログ（第3回の宿題で作成）は共有しない
 learning_log/
 
+# 講義資料（スライドPDFなど）は手元保存のみ
+lecture_materials/
+
 # macOS
 .DS_Store
 
